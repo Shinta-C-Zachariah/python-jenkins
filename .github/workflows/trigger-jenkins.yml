@@ -12,4 +12,7 @@ jobs:
     steps:
       - name: Trigger Jenkins
         run: |
-          curl -X POST http://localhost:8080/job/python-ci-job/build
+          curl -X POST \
+          -u Shinta C Zachariah:11c716c8c15a49c172debc4c479ea2e090 \
+          -H "Jenkins-Crumb:d8599edc0bddb392c244ad21883994dc520c26291c3450519c5156069ff4638b" \
+          http://localhost:8080/job/python-ci-job/build
